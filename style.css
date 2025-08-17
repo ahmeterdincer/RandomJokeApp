@@ -1,0 +1,62 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: cadetblue;
+    color: white;
+    border-radius: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+h1 {
+    padding: 0px 15px;
+    margin-bottom: 30px;
+}
+
+.joke {
+    font-size: 21px;
+    color: cornsilk;
+    width: 90%;
+    ;
+    margin: 0px auto;
+    color: cornsilk;
+    border-top: solid rebeccapurple;
+    padding: 9px;
+}
+
+.result {
+    display: none;
+    border: 3px solid black;
+    padding: 5px;
+    margin-top: 10px;
+    width: 60%;
+    margin: 4px auto;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+
+.new-joke {
+    border: none;
+    margin: 20px 0px;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 6px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.new-joke:hover {
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
